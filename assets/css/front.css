@@ -1,0 +1,34 @@
+/* Ghesti Commerce — front v1.2.0 | خاکستری کمرنگ، لوگو + یک جمله، ریز و تمیز */
+.ghesti-box{direction:rtl;font-family:'Vazirmatn',Tahoma,sans-serif !important;margin:12px 0;width:auto;max-width:100%;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.ghesti-box *{font-family:'Vazirmatn',Tahoma,sans-serif !important}
+.ghesti-box *{box-sizing:border-box}
+
+/* افقی */
+.ghesti-row{display:inline-flex;align-items:center;gap:12px;background:#f4f5f7;border-radius:12px;padding:9px 14px;margin-bottom:0;max-width:100%}
+.ghesti-row .ghesti-logo{height:30px;width:auto;max-width:96px;object-fit:contain;flex:none}
+.ghesti-text{font-size:13.5px;font-weight:400;color:#3d4756;line-height:1.9}
+.ghesti-text strong{font-weight:700;color:#1c2733}
+.ghesti-text .amount{color:inherit}
+.ghesti-logo-text{font-size:13.5px;font-weight:800;color:var(--dark);white-space:nowrap;flex:none}
+
+/* مربعی */
+.ghesti-square-row{display:flex;gap:8px;flex-wrap:wrap}
+.ghesti-square{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:#f4f5f7;border-radius:12px;padding:16px 14px;text-align:center;width:168px}
+.ghesti-square .ghesti-logo{height:40px;width:auto;max-width:110px;object-fit:contain}
+.ghesti-square .ghesti-text{font-size:13px}
+
+/* لیست فروشگاه */
+.ghesti-loop{font-size:12.5px;color:#5b6b7f;font-weight:700;margin:4px 0 0}
+
+@media (max-width:480px){
+  .ghesti-row .ghesti-logo{height:26px;max-width:80px}
+  .ghesti-text{font-size:13px}
+  .ghesti-square{width:calc(50% - 4px)}
+}
+
+/* v1.2.2 — گردی لوگوها + بج آرشیو */
+.ghesti-row .ghesti-logo,.ghesti-square .ghesti-logo{border-radius:9px}
+.ghesti-loop-badge{display:inline-flex;align-items:center;gap:7px;background:#f4f5f7;border-radius:999px;padding:4px 11px 4px 8px;margin-top:6px;font-size:12px;font-weight:400;color:#3d4756;line-height:1.8}
+.ghesti-loop-badge strong,.ghesti-loop-badge .amount{font-weight:700;color:#1c2733}
+.ghesti-loop-badge .ghesti-logo-badge{height:18px;width:auto;max-width:52px;object-fit:contain;border-radius:5px;flex:none}
+.ghesti-loop-badge .ghesti-logo-text{font-size:11.5px}
